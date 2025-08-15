@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="cert.jpeg">
+    <title>Certificates</title>
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background-color: #0f0f1b;
+            color: white;
+        }
+
+        /* Navbar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            background: #1a1a2e;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: cyan;
+        }
+
+        .nav-menu {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: white;
+            font-size: 1rem;
+            transition: 0.3s;
+        }
+
+        .nav-menu a:hover,
+        .nav-menu a.active {
+            color: cyan;
+        }
+
+        /* Headings */
+        h2 {
+            color: cyan;
+            text-align: center;
+            margin-top: 30px;
+            font-size: 2rem;
+        }
+
+        h3 {
+            text-align: center;
+            margin: 15px 0;
+            font-size: 1.3rem;
+            color: lightgray;
+            text-decoration: underline;
+        }
+
+        /* Certificate Grid */
+        .certificates-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 20px;
+        }
+
+        .certificate-card {
+            background: #1a1a2e;
+            border-radius: 15px;
+            overflow: hidden;
+            width: 250px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .certificate-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0px 4px 15px rgba(0, 255, 255, 0.3);
+        }
+
+        .certificate-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .certificate-card a {
+            display: block;
+            padding: 15px;
+            background: cyan;
+            color: black;
+            font-weight: bold;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: background 0.3s ease;
+        }
+
+        .certificate-card a:hover {
+            background: #00e0e0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">Portfolio.</div>
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="certificates.html" class="active">Certificates</a></li>
+            <li><a href="contact.html">Contact-me</a></li>
+        </ul>
+    </nav>
+
+    <!-- Page Heading -->
+    <h2>Certificates</h2>
+    <h3>Mark-sheets</h3>
+
+    <!-- Certificates Grid -->
+    <div class="certificates-container">
+        <div class="certificate-card">
+            <img src="./B.tech.webp" alt="B.Tech Marksheet">
+            <a href="./B.Tech-mark sheet.pdf" target="_blank">B.Tech Mark-sheet</a>
+        </div>
+        <div class="certificate-card">
+            <img src="./12.jpeg" alt="12th Grade Marksheet">
+            <a href="./XII.pdf" target="_blank">XII Mark-sheet</a>
+        </div>
+        <div class="certificate-card">
+            <img src="./10.jpeg" alt="10th Grade Marksheet">
+            <a href="./ssc.pdf" target="_blank">SSC Mark-sheet</a>
+        </div>
+    </div>
+
+    <h3>Merit & Participation Certificates</h3>
+    <div class="certificates-container">
+        <div class="certificate-card">
+            <img src="./merit.jpg" alt="React.js Merit Certificate">
+            <a href="./merit.jpg" target="_blank">React.js - Merit</a>
+        </div>
+        <div class="certificate-card">
+            <img src="./quiz.jpg" alt="Quiz Participation Certificate">
+            <a href="./quiz.jpg" target="_blank">Quiz</a>
+        </div>
+        <div class="certificate-card">
+            <img src="./code-a-thon.jpg" alt="Coding Competition Certificate">
+            <a href="./code-a-thon.jpg" target="_blank">Coding Competition</a>
+        </div>
+        <div class="certificate-card">
+            <img src="./paper presentation.jpg" alt="Paper Presentation Certificate">
+            <a href="./paper presentation.jpg" target="_blank">Paper Presentation</a>
+        </div>
+    </div>
+
+    <h3>Internships</h3>
+    <div class="certificates-container">
+        <div class="certificate-card">
+            <img src="./aiml.jpeg" alt="AI-ML Internship Certificate">
+            <a href="./Ai-ml.pdf" target="_blank">AI-ML</a>
+        </div>
+        <div class="certificate-card">
+            <img src="./android.jpeg" alt="Android Development Internship Certificate">
+            <a href="./Android.pdf" target="_blank">Android Developer</a>
+        </div>
+        <div class="certificate-card">
+            <img src="./java full.jpeg" alt="Java Full Stack Internship Certificate">
+            <a href="./java-full-stack.pdf" target="_blank">Java Full Stack</a>
+        </div>
+    </div>
+</body>
+</html>

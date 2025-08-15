@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="skills.webp" type="image/webp">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      background-color: #0f0f1b;
+      font-family: 'Poppins', sans-serif;
+      color: white;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background-color: #0f0f1b;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: 700;
+      color: white;
+    }
+
+    .nav-menu {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    .nav-menu a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+      position: relative;
+    }
+
+    /* Highlight active page */
+    .nav-menu a.active {
+      color: cyan;
+    }
+
+    .nav-menu a.active::after {
+      content: "";
+      position: absolute;
+      width: 100%;
+      height: 2px;
+      background: cyan;
+      bottom: -5px;
+      left: 0;
+    }
+
+    h1 {
+      color: cyan;
+      margin-left: 60px;
+      margin-top: 30px;
+    }
+
+    /* Image section */
+    .image-section {
+      padding: 40px 60px;
+    }
+
+    .image-stack {
+      display: flex;
+      flex-wrap: wrap;
+      column-gap: 90px;
+      row-gap: 20px;
+    }
+
+    .image-stack .image-box {
+      width: 200px;
+      height: 200px;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 3px solid cyan;
+    }
+
+    .image-stack .image-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Force js.jpeg to next line */
+    .break-row {
+      flex-basis: 100%;
+      height: 0;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">Portfolio.</div>
+    <ul class="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html" class="active">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="certificates.html">Certificates</a></li>
+      <li><a href="contact.html">Contact-me</a></li>
+    </ul>
+  </nav>
+
+  <h1>Skills</h1>
+
+  <!-- Images Section -->
+  <section class="image-section">
+    <div class="image-stack">
+      <div class="image-box"><img src="java.jpeg" alt="Java"></div>
+      <div class="image-box"><img src="python.jpeg" alt="Python"></div>
+      <div class="image-box"><img src="Html.jpeg" alt="HTML"></div>
+      <div class="image-box"><img src="css.jpeg" alt="CSS"></div>
+
+      <div class="break-row"></div> <!-- Forces new row -->
+
+      <div class="image-box"><img src="js.jpeg" alt="JavaScript"></div>
+      <div class="image-box"><img src="react.jpeg" alt="React.js"></div>
+      <div class="image-box"><img src="sql.jpeg" alt="SQL"></div>
+    </div>
+  </section>
+</body>
+</html>
